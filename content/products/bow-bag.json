@@ -1,0 +1,25 @@
+{
+  "images": [
+    "/assets/uploads/bow-bag-b1bc10368dab.webp",
+    "/assets/uploads/bow-bag-b2ef3c6c0c60.webp",
+    "/assets/uploads/bow-bag-752ff7829e91.webp",
+    "/assets/uploads/bow-bag-7628c1d2c99f.webp",
+    "/assets/uploads/bow-bag-95464ea23e7b.webp"
+  ],
+  "status": "available",
+  "price": "€35",
+  "name_en": "Bow bag",
+  "name_bg": "Чанта панделка",
+  "description_en": "Small, cute and neat for everyday",
+  "description_bg": "Малка, сладка и кокетна за всеки ден",
+  "category": "purses",
+  "dimensions": "26 × 16 cm",
+  "colour_en": "According to the customer",
+  "colour_bg": "Според клиента",
+  "material_en": "Macramé cord",
+  "material_bg": "Макраме шнур",
+  "ref": "AP-20",
+  "featured": false,
+  "hero": false,
+  "order": 41
+}
