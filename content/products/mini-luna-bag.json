@@ -1,0 +1,22 @@
+{
+  "images": [
+    "/assets/uploads/mini-luna-bag-d38c33b3af7c.webp",
+    "/assets/uploads/mini-luna-bag-6b85fec002d8.webp"
+  ],
+  "status": "available",
+  "price": "€35",
+  "name_en": "Mini Luna bag",
+  "name_bg": "Мини \"Лýна\" чанта",
+  "description_en": "Perfect for fine dining, cocktails and special events",
+  "description_bg": "Идеална за изискани вечери, коктейли и специални събития",
+  "category": "purses",
+  "dimensions": "23 × 13 cm",
+  "colour_en": "Black",
+  "colour_bg": "Черен",
+  "material_en": "T-shirt yarn",
+  "material_bg": "Трикотажна прежда",
+  "ref": "AP-21",
+  "featured": false,
+  "hero": false,
+  "order": 200
+}
