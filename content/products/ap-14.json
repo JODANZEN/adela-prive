@@ -1,16 +1,16 @@
 {
-  "name_en": "Mini Shopper Bag",
-  "name_bg": "Мини чанта шопър",
-  "status": "available",
-  "price": "€25",
-  "category": "purses",
   "images": [
     "/assets/uploads/ap-14-1.webp",
     "/assets/uploads/ap-14-2.webp",
     "/assets/uploads/ap-14-3.webp"
   ],
+  "status": "available",
+  "price": "€25",
+  "name_en": "Mini Shopper Bag",
+  "name_bg": "Мини чанта шопър",
   "description_en": "A small shopper with cut-out handles",
   "description_bg": "Малка чанта шопър с изрязани дръжки",
+  "category": "purses",
   "dimensions": "20 × 15 × 9 cm",
   "colour_en": "Sand beige",
   "colour_bg": "Пясъчно бежово",
@@ -19,5 +19,5 @@
   "ref": "AP-14",
   "featured": false,
   "hero": false,
-  "order": 140
+  "order": 90
 }
