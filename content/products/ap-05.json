@@ -17,7 +17,7 @@
   "material_en": "Macramé cord",
   "material_bg": "Макраме шнур",
   "ref": "AP-05",
-  "featured": true,
+  "featured": false,
   "hero": false,
   "order": 35
 }
