@@ -1,0 +1,22 @@
+{
+  "images": [
+    "/assets/uploads/triangle-tote-bag-ddf377706721.webp",
+    "/assets/uploads/triangle-tote-bag-212f80b557b0.webp"
+  ],
+  "status": "made-to-order",
+  "price": "€45",
+  "name_en": "Triangle Tote Bag",
+  "name_bg": "Триъгълна чанта тоут",
+  "description_en": "A soft triangle tote with long, loose fringe handles that fall around the bag and adjust its length",
+  "description_bg": "Мека триъгълна чанта с дълги свободни ресни, които се спускат около чантата и регулират дължината ѝ",
+  "category": "purses",
+  "dimensions": "28 × 15 cm",
+  "colour_en": "Burgundy",
+  "colour_bg": "Бордо",
+  "material_en": "T-shirt yarn",
+  "material_bg": "Трикотажна прежда",
+  "ref": "AP-23",
+  "featured": false,
+  "hero": false,
+  "order": 6
+}
