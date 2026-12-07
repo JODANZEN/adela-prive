@@ -1,0 +1,22 @@
+{
+  "images": [
+    "/assets/uploads/matcha-mocha-bag-3cc167273b3f.webp",
+    "/assets/uploads/matcha-mocha-bag-a1ebdc6945ed.webp"
+  ],
+  "status": "available",
+  "price": "€45",
+  "name_en": "Matcha & Mocha bag",
+  "name_bg": "Чанта \"мача и мока\"",
+  "description_en": "Made for morning coffee at your favorite place, Sunday brunch and leisurely afternoons",
+  "description_bg": "Създадена за сутрешно кафе в любимото заведение, неделен брънч и лежерни следобеди",
+  "category": "purses",
+  "dimensions": "24 × 15 см",
+  "colour_en": "Chocolate & pistachio",
+  "colour_bg": "Шоколад & шамфъстък",
+  "material_en": "T-shirt yarn",
+  "material_bg": "Трикотажна прежда",
+  "ref": "AP-22",
+  "featured": false,
+  "hero": false,
+  "order": 110
+}
