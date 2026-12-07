@@ -1,16 +1,16 @@
 {
-  "name_en": "Clutch Bag",
-  "name_bg": "Клъч",
-  "status": "available",
-  "price": "€45",
-  "category": "purses",
   "images": [
     "/assets/uploads/ap-13-1.webp",
     "/assets/uploads/ap-13-2.webp",
     "/assets/uploads/ap-13-3.webp"
   ],
+  "status": "available",
+  "price": "€45",
+  "name_en": "Clutch Bag",
+  "name_bg": "Клъч",
   "description_en": "A soft, rounded clutch with a lined interior",
   "description_bg": "Мек, заоблен клъч с плат отвътре",
+  "category": "purses",
   "dimensions": "32 × 13 × 13 cm",
   "colour_en": "Dusty rose",
   "colour_bg": "Пепелява роза",
@@ -19,5 +19,5 @@
   "ref": "AP-13",
   "featured": false,
   "hero": false,
-  "order": 130
+  "order": 85
 }
