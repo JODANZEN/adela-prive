@@ -16,7 +16,7 @@
   "material_en": "T-shirt yarn",
   "material_bg": "Трикотажна прежда",
   "ref": "AP-22",
-  "featured": false,
+  "featured": true,
   "hero": false,
   "order": 110
 }
