@@ -1,15 +1,15 @@
 {
-  "name_en": "Bucket Bag",
-  "name_bg": "Чанта-торбичка",
-  "status": "available",
-  "price": "€50",
-  "category": "purses",
   "images": [
     "/assets/uploads/ap-08-1.webp",
     "/assets/uploads/ap-08-2.webp"
   ],
+  "status": "available",
+  "price": "€50",
+  "name_en": "Bucket Bag",
+  "name_bg": "Чанта-торбичка",
   "description_en": "A small drawstring bucket bag carried on a beaded handle",
   "description_bg": "Малка чанта-торбичка с връзки и дръжка с мъниста",
+  "category": "purses",
   "dimensions": "16 × 18 cm",
   "colour_en": "White",
   "colour_bg": "Бяло",
@@ -18,5 +18,5 @@
   "ref": "AP-08",
   "featured": false,
   "hero": false,
-  "order": 80
+  "order": 55
 }
